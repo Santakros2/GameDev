@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/orderDetail.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/MyOrdersServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/navbar.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/login.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/cart.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/store.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/AddToCartServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/GameDetailServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/gamedetail.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/homepage.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/CategoryServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/GameStoreServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/gameCategory.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/model/Category.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/dao/UserDao.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/error.jsp</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/filter/AuthFilter.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/CreateOrderServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/model/OrderInfo.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/CheckoutServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/UpdatePaymentServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/CartServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/controller/SendOTPServlet.java</file>
+            <file>file:/C:/Users/ACER/Documents/NetBeansProjects/testing/src/java/com/game/service/SendService.java</file>
+        </group>
+    </open-files>
+</project-private>
